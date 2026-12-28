@@ -81,8 +81,6 @@ async function init() {
     state.resources = await response.json();
     topicFilter.innerHTML += unique(state.resources.flatMap(item => item.topics)).map(topic => `<option value="${escapeHtml(topic)}">${escapeHtml(topic)}</option>`).join("");
     typeFilter.innerHTML += unique(state.resources.map(item => item.type)).map(type => `<option value="${escapeHtml(type)}">${escapeHtml(type)}</option>`).join("");
-    $("#resource-count").textContent = state.resources.length;
-    $("#topic-count").textContent = unique(state.resources.flatMap(item => item.topics)).length;
     $("#pathway-list").innerHTML = [...state.resources].filter(item => item.pathway).sort((a,b) => a.pathway-b.pathway).map(item => `
       <div class="pathway-item"><span class="pathway-num">${String(item.pathway).padStart(2,"0")}</span><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.type)} · ${escapeHtml(item.time)}</p></div><a href="#" data-path-id="${escapeHtml(item.id)}">Explore ↗</a></div>`).join("");
     render();
