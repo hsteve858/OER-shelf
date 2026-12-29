@@ -25,8 +25,9 @@ function bookTemplate(item) {
   const height = 250 + (n * 37) % 51;
   const width = Math.min(78, 52 + Math.round(item.title.length / 3)) + (n % 3) * 4;
   const label = `${item.title}, ${item.creator}. View details${item.pathway ? `. Pathway step ${item.pathway}` : ""}`;
-  return `<div class="book-slot"><button class="book" type="button" data-id="${escapeHtml(item.id)}" title="${escapeHtml(item.title)}" aria-label="${escapeHtml(label)}" style="--c:${bookColors[n % bookColors.length]};--h:${height}px;--w:${width}px">
+  return `<div class="book-slot"><button class="book" type="button" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(label)}" style="--c:${bookColors[n % bookColors.length]};--h:${height}px;--w:${width}px">
     ${item.pathway ? `<span class="book-slip">${item.pathway}</span>` : ""}
+    <span class="book-pop" aria-hidden="true">${escapeHtml(item.title)}</span>
     <span class="book-title">${escapeHtml(item.title)}</span>
     <span class="book-creator">${escapeHtml(item.creator.split(",")[0])}</span>
   </button></div>`;
