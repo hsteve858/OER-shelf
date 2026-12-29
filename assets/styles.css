@@ -74,3 +74,4 @@
 [data-theme=dark] .shelf-plate{color:#33210a}
 [data-theme=dark] .hero-art img{filter:brightness(.82)}
 [data-theme=dark] .book-slip{color:#1d2b24}
+.book{width:calc(var(--w)*.64);padding-inline:1px}.book-title{font-size:12px}.book-creator{font-size:8px}

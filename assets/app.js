@@ -28,7 +28,7 @@ function bookTemplate(item) {
   return `<div class="book-slot"><button class="book" type="button" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(label)}" style="--c:${bookColors[n % bookColors.length]};--h:${height}px;--w:${width}px">
     ${item.pathway ? `<span class="book-slip">${item.pathway}</span>` : ""}
     <span class="book-pop" aria-hidden="true">${escapeHtml(item.title)}</span>
-    <span class="book-title">${escapeHtml(item.title)}</span>
+    <span class="book-title">${escapeHtml(item.spine || item.title)}</span>
     <span class="book-creator">${escapeHtml(item.creator.split(",")[0])}</span>
   </button></div>`;
 }
