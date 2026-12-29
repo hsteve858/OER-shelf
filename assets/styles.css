@@ -21,3 +21,4 @@
 /* Picture beside the page title */
 .hero-grid{grid-template-columns:1fr 1fr;gap:50px}.hero-art img{display:block;width:100%;height:auto}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr;gap:35px}}
+.shelf-break{flex-basis:100%;height:0}

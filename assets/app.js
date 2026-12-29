@@ -45,7 +45,15 @@ function render() {
   const isList = state.view === "list";
   grid.className = isList ? "resource-grid list-view" : "bookshelf";
   grid.hidden = items.length === 0;
-  grid.innerHTML = items.map(isList ? cardTemplate : bookTemplate).join("");
+  if (isList) {
+    grid.innerHTML = items.map(cardTemplate).join("");
+  } else {
+    // Top shelf: the numbered books. Bottom shelf: everything else.
+    const shelves = [items.filter(item => item.pathway), items.filter(item => !item.pathway)];
+    grid.innerHTML = shelves.filter(shelf => shelf.length)
+      .map(shelf => shelf.map(bookTemplate).join(""))
+      .join('<div class="shelf-break" aria-hidden="true"></div>');
+  }
   $("#result-count").textContent = `Showing ${items.length} of ${state.resources.length} resources`;
   $("#empty-state").hidden = items.length !== 0;
   document.querySelectorAll(".view-button").forEach(button => {
@@ -81,8 +89,6 @@ async function init() {
     state.resources = await response.json();
     topicFilter.innerHTML += unique(state.resources.flatMap(item => item.topics)).map(topic => `<option value="${escapeHtml(topic)}">${escapeHtml(topic)}</option>`).join("");
     typeFilter.innerHTML += unique(state.resources.map(item => item.type)).map(type => `<option value="${escapeHtml(type)}">${escapeHtml(type)}</option>`).join("");
-    $("#pathway-list").innerHTML = [...state.resources].filter(item => item.pathway).sort((a,b) => a.pathway-b.pathway).map(item => `
-      <div class="pathway-item"><span class="pathway-num">${String(item.pathway).padStart(2,"0")}</span><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.type)} · ${escapeHtml(item.time)}</p></div><a href="#" data-path-id="${escapeHtml(item.id)}">Explore ↗</a></div>`).join("");
     render();
   } catch (error) {
     grid.innerHTML = `<div class="empty-state"><strong>The collection couldn't load.</strong><p>Run this site from a local web server or publish it on GitHub Pages. ${escapeHtml(error.message)}</p></div>`;
@@ -94,7 +100,6 @@ typeFilter.addEventListener("change", render);
 $("#clear-filters").addEventListener("click", () => { search.value = ""; topicFilter.value = ""; typeFilter.value = ""; render(); });
 document.querySelectorAll(".view-button").forEach(button => button.addEventListener("click", () => { state.view = button.dataset.view; render(); }));
 grid.addEventListener("click", event => { const button = event.target.closest("[data-id]"); if (button) showDetails(button.dataset.id); });
-$("#pathway-list").addEventListener("click", event => { const link = event.target.closest("[data-path-id]"); if (link) { event.preventDefault(); showDetails(link.dataset.pathId); } });
 $(".dialog-close").addEventListener("click", () => $("#resource-dialog").close());
 $("#resource-dialog").addEventListener("click", event => { if (event.target === $("#resource-dialog")) $("#resource-dialog").close(); });
 init();
