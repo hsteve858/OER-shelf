@@ -43,7 +43,7 @@
     "title": "OpenStax Textbooks",
     "creator": "OpenStax, Rice University",
     "year": null,
-    "type": "Textbook collection",
+    "type": "Textbook",
     "topics": [
       "Finding OER",
       "Textbooks"
@@ -63,7 +63,7 @@
     "title": "Open Textbook Library",
     "creator": "University of Minnesota",
     "year": null,
-    "type": "Textbook collection",
+    "type": "Textbook",
     "topics": [
       "Finding OER",
       "Textbooks"
@@ -103,10 +103,11 @@
     "title": "BCcampus Open Education",
     "creator": "BCcampus",
     "year": null,
-    "type": "Open textbook collection / guides",
+    "type": "Textbook",
     "topics": [
       "Finding OER",
-      "Creating OER"
+      "Creating OER",
+      "Textbooks"
     ],
     "level": "Intermediate",
     "time": "Varies",
@@ -278,9 +279,10 @@
     "title": "LibreTexts",
     "creator": "LibreTexts",
     "year": null,
-    "type": "Textbook library",
+    "type": "Textbook",
     "topics": [
-      "STEM & humanities"
+      "STEM & humanities",
+      "Textbooks"
     ],
     "level": "Foundational",
     "time": "Self-paced",
@@ -319,7 +321,8 @@
     "year": null,
     "type": "Textbook",
     "topics": [
-      "History"
+      "History",
+      "Textbooks"
     ],
     "level": "Foundational",
     "time": "Self-paced",
@@ -339,7 +342,8 @@
     "year": null,
     "type": "Textbook",
     "topics": [
-      "Psychology"
+      "Psychology",
+      "Textbooks"
     ],
     "level": "Foundational",
     "time": "Self-paced",
@@ -359,7 +363,8 @@
     "year": null,
     "type": "Textbook",
     "topics": [
-      "Nursing & health"
+      "Nursing & health",
+      "Textbooks"
     ],
     "level": "Foundational",
     "time": "Self-paced",
@@ -379,7 +384,8 @@
     "year": null,
     "type": "Textbook",
     "topics": [
-      "Music & arts"
+      "Music & arts",
+      "Textbooks"
     ],
     "level": "Foundational",
     "time": "Self-paced",
