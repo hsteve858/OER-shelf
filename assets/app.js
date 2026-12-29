@@ -24,9 +24,8 @@ function bookTemplate(item) {
   const n = state.resources.indexOf(item);
   const height = 250 + (n * 37) % 51;
   const width = Math.min(78, 52 + Math.round(item.title.length / 3)) + (n % 3) * 4;
-  const label = `${item.title}, ${item.creator}. View details${item.pathway ? `. Pathway step ${item.pathway}` : ""}`;
+  const label = `${item.title}, ${item.creator}. View details`;
   return `<div class="book-slot"><button class="book" type="button" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(label)}" style="--c:${bookColors[n % bookColors.length]};--h:${height}px;--w:${width}px">
-    ${item.pathway ? `<span class="book-slip">${item.pathway}</span>` : ""}
     <span class="book-pop" aria-hidden="true">${escapeHtml(item.title)}</span>
     <span class="book-title">${escapeHtml(item.spine || item.title)}</span>
     <span class="book-creator">${escapeHtml(item.creator.split(",")[0])}</span>
@@ -51,7 +50,7 @@ function render() {
   } else {
     // Each shelf has a brass plate and a short description. To change them, edit the words here.
     const shelves = [
-      ["Start here", "Guides, textbooks and repositories, numbered in reading order", items.filter(item => item.pathway)],
+      ["Start here", "Guides, textbooks and repositories for newcomers", items.filter(item => item.pathway)],
       ["Journals & open media", "Research journals, images and other media", items.filter(item => !item.pathway && item.shelf !== "subjects")],
       ["Subjects & disciplines", "Higher education resources by field of study", items.filter(item => item.shelf === "subjects")]
     ];
