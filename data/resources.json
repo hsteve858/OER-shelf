@@ -157,5 +157,120 @@
     "pathway": 8,
     "verified": "2026-12-28",
     "notes": "Check the edition and licensing information on the site before reusing or adapting sections."
+  },
+  {
+    "id": "irrodl",
+    "title": "IRRODL",
+    "creator": "Athabasca University",
+    "year": null,
+    "type": "Journal",
+    "topics": [
+      "Research"
+    ],
+    "level": "Foundational",
+    "time": "Varies by article",
+    "license": "CC BY 4.0",
+    "access": "Free to access",
+    "url": "https://irrodl.org/index.php/irrodl/about",
+    "description": "A refereed journal on research, theory and practice in open and distributed learning.",
+    "pathway": null,
+    "verified": "2026-12-28",
+    "notes": "Credit the authors and link to the article when reusing it."
+  },
+  {
+    "id": "open-praxis",
+    "title": "Open Praxis",
+    "creator": "ICDE",
+    "year": null,
+    "type": "Journal",
+    "topics": [
+      "Research"
+    ],
+    "level": "Foundational",
+    "time": "Varies by article",
+    "license": "CC BY 4.0",
+    "access": "Free to access",
+    "url": "https://openpraxis.org",
+    "description": "A peer-reviewed journal on open, distance and flexible education.",
+    "pathway": null,
+    "verified": "2026-12-28",
+    "notes": "Cite the journal as the source when reusing an article."
+  },
+  {
+    "id": "doaj",
+    "title": "Directory of Open Access Journals",
+    "creator": "DOAJ",
+    "year": null,
+    "type": "Journal directory",
+    "topics": [
+      "Research",
+      "Repositories"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "Varies by journal",
+    "access": "Free to access",
+    "url": "https://doaj.org/about",
+    "description": "An index of peer-reviewed open access journals from many disciplines and languages.",
+    "pathway": null,
+    "verified": "2026-12-28",
+    "notes": "Check the license of each journal before reuse."
+  },
+  {
+    "id": "wikimedia-commons",
+    "title": "Wikimedia Commons",
+    "creator": "Wikimedia",
+    "year": null,
+    "type": "Media collection",
+    "topics": [
+      "Images & media"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "Varies by file; freely licensed or public domain",
+    "access": "Free to access",
+    "url": "https://commons.wikimedia.org",
+    "description": "A large collection of educational images, audio and video.",
+    "pathway": null,
+    "verified": "2026-12-28",
+    "notes": "Check each file's license and attribution requirements."
+  },
+  {
+    "id": "openverse",
+    "title": "Openverse",
+    "creator": "WordPress project",
+    "year": null,
+    "type": "Media search",
+    "topics": [
+      "Images & media"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "Varies by item",
+    "access": "Free to access",
+    "url": "https://openverse.org",
+    "description": "A search tool for openly licensed and public domain images and audio.",
+    "pathway": null,
+    "verified": "2026-12-28",
+    "notes": "Openverse does not verify license details, so confirm them at the source."
+  },
+  {
+    "id": "smithsonian-open-access",
+    "title": "Smithsonian Open Access",
+    "creator": "Smithsonian Institution",
+    "year": null,
+    "type": "Media collection",
+    "topics": [
+      "Images & media"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "CC0 for items marked Open Access",
+    "access": "Free to access",
+    "url": "https://www.si.edu/openaccess",
+    "description": "Museum, library and archive images and data that can be downloaded and reused.",
+    "pathway": null,
+    "verified": "2026-12-28",
+    "notes": "Look for the CC0 mark; some uses may still need other permissions."
   }
 ]
