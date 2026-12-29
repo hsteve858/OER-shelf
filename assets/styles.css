@@ -33,3 +33,4 @@
 .shelf-plate::before,.shelf-plate::after{content:"";position:absolute;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#77581f;box-shadow:inset 1px 1px 0 #fff3c4}
 .shelf-plate::before{left:7px}.shelf-plate::after{right:7px}
 .shelf-ledge p{margin:0;font-size:12px;line-height:1.35;color:#f9e6c6;text-shadow:0 1px 2px #000b}
+.bookshelf{max-width:680px;margin:0 auto}
