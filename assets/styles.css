@@ -17,3 +17,7 @@
 .book-creator{max-height:120px;flex:none;white-space:nowrap;text-overflow:ellipsis;font:600 10px/1.2 var(--sans);letter-spacing:.04em}
 .book-slip{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);min-width:20px;padding:1px 5px 2px;background:#f4ecd8;color:var(--ink);font:13px/1.3 var(--serif);border-radius:2px 2px 0 0}
 @media(prefers-reduced-motion:reduce){.book{transition:none}}
+
+/* Picture beside the page title */
+.hero-grid{grid-template-columns:1fr 1fr;gap:50px}.hero-art img{display:block;width:100%;height:auto}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr;gap:35px}}
