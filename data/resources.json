@@ -272,5 +272,125 @@
     "pathway": null,
     "verified": "2026-12-28",
     "notes": "Look for the CC0 mark; some uses may still need other permissions."
+  },
+  {
+    "id": "libretexts",
+    "title": "LibreTexts",
+    "creator": "LibreTexts",
+    "year": null,
+    "type": "Textbook library",
+    "topics": [
+      "STEM & humanities"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "Mostly Creative Commons; varies by page",
+    "access": "Free to access",
+    "url": "https://libretexts.org/about-us",
+    "description": "College textbooks and course materials in subject libraries that instructors can remix.",
+    "pathway": null,
+    "shelf": "subjects",
+    "verified": "2026-12-29",
+    "notes": "Check the license on each book or page before adapting it."
+  },
+  {
+    "id": "phet",
+    "title": "PhET Simulations",
+    "creator": "University of Colorado Boulder",
+    "year": null,
+    "type": "Simulations",
+    "topics": [
+      "Science & math"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "CC BY 4.0 for earlier simulations; newer terms differ",
+    "access": "Free to access",
+    "url": "https://phet.colorado.edu",
+    "description": "Interactive simulations for physics, chemistry, biology, earth science and mathematics.",
+    "pathway": null,
+    "shelf": "subjects",
+    "verified": "2026-12-29",
+    "notes": "Free for students and educators. Simulations released after March 29, 2026 have different terms, and commercial use needs a license."
+  },
+  {
+    "id": "american-yawp",
+    "title": "The American Yawp",
+    "creator": "Joseph Locke and Ben Wright, editors",
+    "year": null,
+    "type": "Textbook",
+    "topics": [
+      "History"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "CC BY-SA 4.0",
+    "access": "Free to access",
+    "url": "https://www.americanyawp.com/about.html",
+    "description": "A collaboratively written U.S. history textbook for college survey courses.",
+    "pathway": null,
+    "shelf": "subjects",
+    "verified": "2026-12-29",
+    "notes": "Credit the source and share adaptations under the same license."
+  },
+  {
+    "id": "noba",
+    "title": "Noba Psychology",
+    "creator": "Diener Education Fund",
+    "year": null,
+    "type": "Textbook",
+    "topics": [
+      "Psychology"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "CC BY-NC-SA 4.0",
+    "access": "Free to access",
+    "url": "https://nobaproject.com",
+    "description": "Psychology modules that instructors can assemble into course textbooks.",
+    "pathway": null,
+    "shelf": "subjects",
+    "verified": "2026-12-29",
+    "notes": "Noncommercial use only; share adaptations under the same license."
+  },
+  {
+    "id": "open-rn",
+    "title": "Open RN Nursing Textbooks",
+    "creator": "Open RN",
+    "year": null,
+    "type": "Textbook",
+    "topics": [
+      "Nursing & health"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "CC BY 4.0",
+    "access": "Free to access",
+    "url": "https://cvtc.edu/openrn",
+    "description": "Peer-reviewed textbooks and virtual simulations for nursing students.",
+    "pathway": null,
+    "shelf": "subjects",
+    "verified": "2026-12-29",
+    "notes": "Credit Open RN when reusing."
+  },
+  {
+    "id": "open-music-theory",
+    "title": "Open Music Theory",
+    "creator": "Mark Gotham and others",
+    "year": null,
+    "type": "Textbook",
+    "topics": [
+      "Music & arts"
+    ],
+    "level": "Foundational",
+    "time": "Self-paced",
+    "license": "CC BY-SA 4.0",
+    "access": "Free to access",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "description": "A textbook and workbook for undergraduate music theory.",
+    "pathway": null,
+    "shelf": "subjects",
+    "verified": "2026-12-29",
+    "notes": "Check for exceptions on individual media; share adaptations under the same license."
   }
 ]

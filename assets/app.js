@@ -51,7 +51,8 @@ function render() {
     // Each shelf has a brass plate and a short description. To change them, edit the words here.
     const shelves = [
       ["Start here", "Guides, textbooks and repositories, numbered in reading order", items.filter(item => item.pathway)],
-      ["Journals & open media", "Research journals, images and other media", items.filter(item => !item.pathway)]
+      ["Journals & open media", "Research journals, images and other media", items.filter(item => !item.pathway && item.shelf !== "subjects")],
+      ["Subjects & disciplines", "Higher education resources by field of study", items.filter(item => item.shelf === "subjects")]
     ];
     grid.innerHTML = shelves.filter(([, , books]) => books.length)
       .map(([label, about, books]) => `<div role="group" aria-label="${label}"><div class="shelf-row">${books.map(bookTemplate).join("")}</div><div class="shelf-ledge"><h3 class="shelf-plate">${label}</h3><p>${about}</p></div></div>`)
