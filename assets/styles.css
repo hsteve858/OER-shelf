@@ -45,3 +45,32 @@
 .book:hover,.book:focus-visible{z-index:5}
 .book-pop{display:none;position:absolute;bottom:calc(100% + 22px);left:50%;transform:translateX(-50%);width:max-content;max-width:170px;padding:5px 10px;border-radius:4px;background:#fffaf0;color:var(--ink);border:1px solid #a06a3c;box-shadow:0 4px 12px #0008;font:14px/1.3 var(--serif);text-align:center;pointer-events:none}
 .book:hover .book-pop,.book:focus-visible .book-pop{display:block}
+
+/* Lamp pull cord (dark mode switch) */
+.hero{position:relative}
+.lamp-cord{position:absolute;top:0;right:28px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 8px 6px;border:0;background:none;cursor:pointer;color:#f5e8d4;font:700 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;transform-origin:top center;z-index:4}
+.lamp-string{width:2px;height:48px;background:repeating-linear-gradient(#e8cd86 0 4px,#9c8246 4px 6px)}
+.lamp-bulb{width:24px;height:24px;margin-top:-7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#ffe58a 45%,#e9b949);box-shadow:0 0 18px 6px #ffd86b99}
+.lamp-cord:hover .lamp-string{height:54px}
+.lamp-cord:focus-visible{outline:2px solid #ffe9b8}
+.lamp-cord.tug{animation:tug .7s ease-out}
+@keyframes tug{0%{transform:none}18%{transform:translateY(14px)}40%{transform:rotate(9deg)}60%{transform:rotate(-6deg)}80%{transform:rotate(3deg)}100%{transform:none}}
+@media(prefers-reduced-motion:reduce){.lamp-cord.tug{animation:none}}
+
+/* Dark mode */
+[data-theme=dark]{color-scheme:dark;--paper:#121815;--ink:#ece9dc;--muted:#a9b4ac;--line:#35433b}
+[data-theme=dark] .lamp-bulb{background:radial-gradient(circle at 35% 35%,#dfe6ee,#7b8794 55%,#48525c);box-shadow:none}
+[data-theme=dark] .hero{background:#0f1c17}
+[data-theme=dark] .shelf-section{background:#161d19}
+[data-theme=dark] :is(.search-box,.select-wrap select,.resource-card,.empty-state,.resource-dialog,.view-button.active){background:#202923;border-color:var(--line);color:var(--ink)}
+[data-theme=dark] .list-view .resource-card{background:transparent}
+[data-theme=dark] :is(.clear-button,.view-button,.collection-meta,.card-creator,.card-description,.card-meta,.dialog-description,.dialog-close,.select-wrap select){color:var(--muted)}
+[data-theme=dark] :is(.detail-button,.dialog-link){color:#a8d3b4}
+[data-theme=dark] :is(.section-kicker,.dialog-kicker,.card-number){color:#d2b18e}
+[data-theme=dark] :is(.tag,.dialog-note){background:#2c3a32;color:#cfe0d3}
+[data-theme=dark] .card-bottom{border-color:var(--line)}
+[data-theme=dark] footer{background:#0e1411;color:var(--ink)}
+[data-theme=dark] .book-pop{color:#1d2b24}
+[data-theme=dark] .shelf-plate{color:#33210a}
+[data-theme=dark] .hero-art img{filter:brightness(.82)}
+[data-theme=dark] .book-slip{color:#1d2b24}
