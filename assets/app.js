@@ -48,11 +48,14 @@ function render() {
   if (isList) {
     grid.innerHTML = items.map(cardTemplate).join("");
   } else {
-    // Top shelf: the numbered books. Bottom shelf: everything else.
-    const shelves = [items.filter(item => item.pathway), items.filter(item => !item.pathway)];
-    grid.innerHTML = shelves.filter(shelf => shelf.length)
-      .map(shelf => shelf.map(bookTemplate).join(""))
-      .join('<div class="shelf-break" aria-hidden="true"></div>');
+    // Each shelf has a label. To rename a shelf, change the words here.
+    const shelves = [
+      ["Start here", items.filter(item => item.pathway)],
+      ["Journals & open media", items.filter(item => !item.pathway)]
+    ];
+    grid.innerHTML = shelves.filter(([, books]) => books.length)
+      .map(([label, books]) => `<h3 class="shelf-label">${label}</h3><div class="shelf-row">${books.map(bookTemplate).join("")}</div>`)
+      .join("");
   }
   $("#result-count").textContent = `Showing ${items.length} of ${state.resources.length} resources`;
   $("#empty-state").hidden = items.length !== 0;
