@@ -48,13 +48,13 @@ function render() {
   if (isList) {
     grid.innerHTML = items.map(cardTemplate).join("");
   } else {
-    // Each shelf has a label. To rename a shelf, change the words here.
+    // Each shelf has a brass plate and a short description. To change them, edit the words here.
     const shelves = [
-      ["Start here", items.filter(item => item.pathway)],
-      ["Journals & open media", items.filter(item => !item.pathway)]
+      ["Start here", "Guides, textbooks and repositories, numbered in reading order", items.filter(item => item.pathway)],
+      ["Journals & open media", "Research journals, images and other media", items.filter(item => !item.pathway)]
     ];
-    grid.innerHTML = shelves.filter(([, books]) => books.length)
-      .map(([label, books]) => `<h3 class="shelf-label">${label}</h3><div class="shelf-row">${books.map(bookTemplate).join("")}</div>`)
+    grid.innerHTML = shelves.filter(([, , books]) => books.length)
+      .map(([label, about, books]) => `<div role="group" aria-label="${label}"><div class="shelf-row">${books.map(bookTemplate).join("")}</div><div class="shelf-ledge"><h3 class="shelf-plate">${label}</h3><p>${about}</p></div></div>`)
       .join("");
   }
   $("#result-count").textContent = `Showing ${items.length} of ${state.resources.length} resources`;
