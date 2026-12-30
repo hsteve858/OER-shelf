@@ -77,3 +77,6 @@
 .book{width:calc(var(--w)*.64);padding-inline:1px}.book-title{font-size:12px}.book-creator{font-size:8px}
 /* Tighter space between the title section and "Browse the shelf" */
 .hero{min-height:0}.hero-inner{padding-bottom:0}.hero-grid{padding-bottom:42px}.shelf-section{padding-top:48px}
+/* Faint wood texture behind "Browse the shelf" (the section keeps its own color) */
+.shelf-section{background-image:url(wood.svg);background-repeat:repeat}
+[data-theme=dark] .shelf-section{background-image:url(wood.svg)}
