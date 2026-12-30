@@ -160,6 +160,64 @@
     "notes": "Check the edition and licensing information on the site before reusing or adapting sections."
   },
   {
+    "id": "skillscommons",
+    "title": "SkillsCommons",
+    "creator": "California State University / MERLOT",
+    "year": null,
+    "type": "Repository",
+    "topics": [
+      "Finding OER",
+      "Repositories"
+    ],
+    "level": "All levels",
+    "time": "Self-paced",
+    "license": "CC BY for grant materials; check each item",
+    "access": "Free to access",
+    "url": "https://partner.skillscommons.org/",
+    "description": "A repository of open workforce training materials from community colleges.",
+    "pathway": 9,
+    "verified": "2026-12-30",
+    "notes": "Check each item's license and credit the creator."
+  },
+  {
+    "id": "mason-oer-metafinder",
+    "title": "Mason OER Metafinder (MOM)",
+    "creator": "George Mason University Libraries",
+    "year": null,
+    "type": "Search tool",
+    "topics": [
+      "Finding OER"
+    ],
+    "level": "All levels",
+    "time": "Self-paced",
+    "license": "Varies by item",
+    "access": "Free to access",
+    "url": "https://oer.deepwebaccess.com/oer/desktop/en/search.html",
+    "description": "A real-time federated search that looks across many OER sources at once.",
+    "pathway": 10,
+    "verified": "2026-12-30",
+    "notes": "Check the license at the source of each result."
+  },
+  {
+    "id": "teaching-commons",
+    "title": "Teaching Commons",
+    "creator": "Digital Commons Network",
+    "year": null,
+    "type": "Discovery platform",
+    "topics": [
+      "Finding OER"
+    ],
+    "level": "All levels",
+    "time": "Self-paced",
+    "license": "Varies by item",
+    "access": "Free to access",
+    "url": "https://teachingcommons.us/",
+    "description": "Open textbooks, course materials, lesson plans and multimedia from colleges and universities.",
+    "pathway": 11,
+    "verified": "2026-12-30",
+    "notes": "Check each item's page for its license."
+  },
+  {
     "id": "irrodl",
     "title": "IRRODL",
     "creator": "Athabasca University",
