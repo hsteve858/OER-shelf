@@ -25,7 +25,7 @@ function bookTemplate(item) {
   const height = 250 + (n * 37) % 51;
   const width = Math.min(78, 52 + Math.round(item.title.length / 3)) + (n % 3) * 4;
   const label = `${item.title}, ${item.creator}. View details`;
-  return `<div class="book-slot"><button class="book" type="button" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(label)}" style="--c:${bookColors[n % bookColors.length]};--h:${height}px;--w:${width}px">
+  return `<div class="book-slot"><button class="book" type="button" data-type="${escapeHtml(item.type)}" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(label)}" style="--c:${bookColors[n % bookColors.length]};--h:${height}px;--w:${width}px">
     <span class="book-pop" aria-hidden="true">${escapeHtml(item.title)}</span>
     <span class="book-title">${escapeHtml(item.spine || item.title)}</span>
     <span class="book-creator">${escapeHtml(item.creator.split(",")[0])}</span>

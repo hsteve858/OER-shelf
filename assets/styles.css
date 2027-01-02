@@ -80,3 +80,15 @@
 /* Faint wood texture behind "Browse the shelf" (the section keeps its own color) */
 .shelf-section{background-image:url(wood.svg);background-repeat:repeat}
 [data-theme=dark] .shelf-section{background-image:url(wood.svg)}
+
+/* Spine lettering by format. Textbooks keep the classic gold serif. */
+/* Simulations: thin white letters with a dark outline */
+.book[data-type="Simulations"] .book-title{font:300 13px/1.15 var(--sans);letter-spacing:.04em;color:#fff;text-shadow:-1px -1px 0 #0b0b0b,1px -1px 0 #0b0b0b,-1px 1px 0 #0b0b0b,1px 1px 0 #0b0b0b}
+/* Journals: italic serif in white */
+.book:is([data-type="Journal"],[data-type="Journal directory"]) .book-title{font-style:italic;color:#fff}
+/* Images and media: spaced capitals in pale blue */
+.book:is([data-type="Media collection"],[data-type="Media search"]) .book-title{font:600 10.5px/1.25 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:#d6ecff}
+/* Places to search: bold modern letters */
+.book:is([data-type="Repository"],[data-type="Learning-materials repository"],[data-type="Search tool"],[data-type="Discovery platform"]) .book-title{font:700 11.5px/1.2 var(--sans);color:#fff}
+/* Guides and policy: gold small capitals */
+.book:is([data-type="Guide"],[data-type="Handbook"],[data-type="Policy / framework"]) .book-title{font-variant:small-caps;letter-spacing:.03em;color:#ffd978}
