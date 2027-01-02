@@ -256,26 +256,6 @@
     "notes": "Cite the journal as the source when reusing an article."
   },
   {
-    "id": "doaj",
-    "title": "Directory of Open Access Journals",
-    "creator": "DOAJ",
-    "year": null,
-    "type": "Journal directory",
-    "topics": [
-      "Research",
-      "Repositories"
-    ],
-    "level": "Foundational",
-    "time": "Self-paced",
-    "license": "Varies by journal",
-    "access": "Free to access",
-    "url": "https://doaj.org/about",
-    "description": "An index of peer-reviewed open access journals from many disciplines and languages.",
-    "pathway": null,
-    "verified": "2026-12-28",
-    "notes": "Check the license of each journal before reuse."
-  },
-  {
     "id": "wikimedia-commons",
     "title": "Wikimedia Commons",
     "creator": "Wikimedia",
