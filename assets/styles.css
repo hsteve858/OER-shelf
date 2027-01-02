@@ -92,3 +92,31 @@
 .book:is([data-type="Repository"],[data-type="Learning-materials repository"],[data-type="Search tool"],[data-type="Discovery platform"]) .book-title{font:700 11.5px/1.2 var(--sans);color:#fff}
 /* Guides and policy: gold small capitals */
 .book:is([data-type="Guide"],[data-type="Handbook"],[data-type="Policy / framework"]) .book-title{font-variant:small-caps;letter-spacing:.03em;color:#ffd978}
+
+/* ===== Bookcase and bindings ===== */
+.bookshelf{border:16px solid #7a4826;border-top:0;border-bottom:10px solid #5e371c;box-shadow:inset 0 0 0 2px #3a2010,0 14px 26px #2a170a55;background:#2a180c}
+.bookshelf::before{content:"";display:block;height:26px;margin:0 -16px;background:linear-gradient(#b57b48 0 5px,#8c562d 5px 11px,#5a3418 11px 14px,#9a6236 14px 21px,#4a2a13)}
+.shelf-row{column-gap:1px;padding:0 10px;background:repeating-linear-gradient(180deg,#0000 0 261px,#b98252 261px 264px,#8a5630 264px 269px,#5e371c 269px 285px),repeating-linear-gradient(90deg,#0007 0 2px,#ffffff0d 2px 3px,#0000 3px 47px,#0002 47px 49px,#0000 49px 83px),linear-gradient(#3f2615,#3f2615)}
+.book{width:calc(var(--w)*.74);height:calc(var(--h)*.8);border-radius:3px 3px 0 0;box-shadow:inset 0 2px 0 #ffffff30,2px 0 4px #0008;background:url(grain.svg),linear-gradient(90deg,#000a,#ffffff26 20%,#0000 45%,#0000 70%,#000b),var(--c)}
+.book-slot:nth-child(3n) .book{height:calc(var(--h)*.74)}
+.book-slot:nth-child(4n+2) .book{width:calc(var(--w)*.86);height:calc(var(--h)*.83)}
+.book-slot:nth-child(5n) .book{width:calc(var(--w)*.66)}
+/* Textbooks: leather with raised bands and gold lettering */
+.book[data-type="Textbook"]::before,.book[data-type="Textbook"]::after{height:8px;border:0;background:linear-gradient(#ffffff55,#ffffff12 35%,#0007);box-shadow:0 2px 3px #0008}
+.book[data-type="Textbook"] .book-title{font-weight:700;color:#f3d690;text-shadow:0 -1px 0 #0009}
+.book[data-type="Textbook"] .book-creator{color:#f3d690}
+/* Journals: cloth with a cream title label */
+.book[data-type="Journal"] .book-title{flex:0 1 auto;margin-block:auto;width:calc(100% - 4px);padding:9px 0;background:#f2ead3;color:#2b2114;text-shadow:none;border:1px solid #b99a55;box-shadow:inset 0 0 0 2px #f2ead3,inset 0 0 0 3px #b99a55}
+/* Places to search: cream paperbacks with a colored top */
+.book:is([data-type="Repository"],[data-type="Search tool"],[data-type="Discovery platform"]){padding-top:34px;border-radius:1px;background:url(grain.svg),linear-gradient(90deg,#0006,#fff3 18%,#0000 50%,#0005),linear-gradient(var(--c) 0 27px,#ede7d8 27px)}
+.book:is([data-type="Repository"],[data-type="Search tool"],[data-type="Discovery platform"]) :is(.book-title,.book-creator){color:#1d2433}
+.book:is([data-type="Repository"],[data-type="Search tool"],[data-type="Discovery platform"])::before,.book:is([data-type="Repository"],[data-type="Search tool"],[data-type="Discovery platform"])::after{display:none}
+/* Images, media and simulations: bright covers with diagonal stripes near the foot */
+.book:is([data-type="Media collection"],[data-type="Media search"],[data-type="Simulations"]){padding-bottom:40px;background:url(grain.svg),linear-gradient(90deg,#0008,#ffffff2b 20%,#0000 55%,#0008),linear-gradient(var(--c) calc(100% - 34px),#0000 0 calc(100% - 10px),var(--c) 0),repeating-linear-gradient(45deg,#f4efe2 0 5px,var(--c) 5px 11px)}
+.book:is([data-type="Media collection"],[data-type="Media search"],[data-type="Simulations"])::after{display:none}
+.book:is([data-type="Media collection"],[data-type="Media search"],[data-type="Simulations"])::before{top:10px}
+/* One book on each shelf leans on its neighbor */
+.shelf-row .book-slot:last-child:not(:first-child){margin-left:16px}
+.shelf-row .book-slot:last-child:not(:first-child) .book{transform-origin:0 100%;transform:rotate(-4.5deg)}
+.shelf-row .book-slot .book:is(:hover,:focus-visible){transform:translateY(-9px)}
+.book:is([data-type="Repository"],[data-type="Search tool"],[data-type="Discovery platform"],[data-type="Media collection"],[data-type="Media search"],[data-type="Simulations"]) .book-creator{max-height:54px}.book:is([data-type="Media collection"],[data-type="Media search"]) .book-title{font-size:9.5px;letter-spacing:.04em}.book[data-type="Repository"] .book-title{font-size:11px}
